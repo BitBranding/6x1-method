@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="description" content="The 6x1 Method for clothing brands: one audience, one message, one offer, one product, one traffic source, for one year. Score your brand and find your weakest link.">
+<title>The 6x1 Method — BitBranding</title>
 </head>
 <body>
-<title>The 6x1 Method — BitBranding</title>
 <style>
 @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&display=swap');
 :root{
@@ -44,8 +44,8 @@
   border-radius:50%;background:radial-gradient(circle,rgba(232,219,178,.16),transparent 70%)}
 .hero .wrap{padding-top:clamp(48px,7vw,84px);padding-bottom:clamp(52px,7vw,88px);position:relative;z-index:2}
 .hero-ghost{position:absolute;right:-.06em;bottom:-.24em;z-index:1;font-weight:900;line-height:1;
-  font-size:clamp(200px,34vw,480px);letter-spacing:-.05em;color:transparent;
-  -webkit-text-stroke:2px rgba(232,219,178,.13);pointer-events:none;user-select:none}
+  font-size:clamp(200px,34vw,480px);letter-spacing:-.05em;color:rgba(232,219,178,.09);
+  pointer-events:none;user-select:none}
 .side-label{position:absolute;right:26px;top:50%;z-index:2;transform:rotate(90deg) translateX(-50%);
   transform-origin:right top;font-size:10px;font-weight:700;letter-spacing:.34em;text-transform:uppercase;
   color:rgba(192,215,225,.55);white-space:nowrap}
@@ -62,7 +62,7 @@
 }
 
 /* marquee */
-.marquee{background:var(--cream);overflow:hidden;border-bottom:1px solid #ddd0a4}
+.marquee{background:var(--cream);overflow:hidden;border-top:1px solid #ddd0a4;border-bottom:1px solid #ddd0a4}
 .marquee-track{display:flex;align-items:center;gap:26px;width:max-content;padding:11px 0;
   animation:mq 32s linear infinite}
 .marquee-track span{font-size:11.5px;font-weight:800;letter-spacing:.3em;text-transform:uppercase;
@@ -71,17 +71,15 @@
 @keyframes mq{to{transform:translateX(-50%)}}
 @media(prefers-reduced-motion:reduce){.marquee-track{animation:none}}
 .hero .eyebrow{color:var(--cream)}
-.h-title{font-weight:900;letter-spacing:-.03em;line-height:.94;
-  font-size:clamp(46px,9vw,92px);margin-top:16px;text-wrap:balance}
+.h-title{font-weight:900;letter-spacing:-.03em;line-height:.96;
+  font-size:clamp(46px,9vw,92px);margin-top:22px;text-wrap:balance}
 .h-title .tm{font-size:.32em;vertical-align:super;font-weight:700;color:var(--cream);letter-spacing:0}
-.h-sub{font-weight:800;font-size:clamp(22px,3.4vw,32px);color:var(--blue);margin-top:18px;letter-spacing:-.01em}
-.h-rule{height:4px;width:92px;background:var(--bronze);border-radius:3px;margin:26px 0}
-.h-tag{font-weight:500;font-size:clamp(16px,2vw,19px);color:#e3ebee;max-width:34em}
+.h-tag{font-weight:500;font-size:clamp(16px,2vw,19px);color:#e3ebee;max-width:34em;margin-top:24px}
 .proof{margin-top:34px;display:inline-flex;flex-direction:column;gap:6px;
   background:rgba(255,255,255,.08);border-left:4px solid var(--bronze);
   border-radius:10px;padding:20px 26px}
 .proof .big{font-weight:900;font-size:clamp(24px,4vw,34px);letter-spacing:-.01em;font-variant-numeric:tabular-nums}
-.proof .big em{color:var(--bronze);font-style:normal;font-weight:700;padding:0 .18em}
+.proof .big em{color:#9fb4bc;font-style:normal;font-weight:700;padding:0 .18em}
 .proof .cap{font-weight:500;font-size:13.5px;color:var(--blue);max-width:40em}
 
 /* path index */
@@ -100,7 +98,7 @@
 }
 
 /* intro strip */
-.intro .wrap{padding:clamp(40px,6vw,64px) clamp(20px,5vw,44px) clamp(6px,2vw,10px)}
+.intro .wrap{padding:clamp(40px,6vw,64px) clamp(20px,5vw,44px) clamp(30px,4vw,44px)}
 .intro h2{font-weight:800;font-size:clamp(24px,3.6vw,34px);letter-spacing:-.01em;color:var(--slate);
   max-width:16em;text-wrap:balance}
 .intro p{margin-top:14px;color:var(--muted);font-size:17px;max-width:40em}
@@ -112,10 +110,10 @@
 .pillar.alt{background:#faf6ec;border-top-color:#efe6cf}
 .pillar .wrap{position:relative;z-index:1}
 .p-ghost{position:absolute;top:-.12em;right:-.04em;z-index:0;font-weight:900;line-height:1;
-  font-size:clamp(140px,22vw,300px);letter-spacing:-.06em;color:transparent;
-  -webkit-text-stroke:2px rgba(184,128,87,.14);font-variant-numeric:tabular-nums;
+  font-size:clamp(140px,22vw,300px);letter-spacing:-.06em;color:rgba(184,128,87,.07);
+  font-variant-numeric:tabular-nums;
   pointer-events:none;user-select:none}
-.pillar.alt .p-ghost{-webkit-text-stroke-color:rgba(184,128,87,.18)}
+.pillar.alt .p-ghost{color:rgba(184,128,87,.10)}
 .reveal{opacity:0;transform:translateY(14px)}
 .reveal.in{opacity:1;transform:none;transition:opacity .5s ease,transform .5s ease}
 .p-head{display:flex;align-items:baseline;gap:clamp(14px,2.4vw,26px)}
@@ -128,7 +126,7 @@
 .p-what{font-size:17.5px;font-weight:500;color:#334046;max-width:34em}
 .p-howlabel{margin-top:22px;font-size:12px;font-weight:800;letter-spacing:.14em;
   text-transform:uppercase;color:var(--bronze)}
-.p-how{list-style:none;counter-reset:s;margin-top:14px;display:flex;flex-direction:column;gap:12px}
+.p-how{list-style:none;counter-reset:s;margin-top:20px;display:flex;flex-direction:column;gap:12px}
 .p-how li{counter-increment:s;position:relative;padding-left:40px;font-size:15px;color:#3a474d}
 .p-how li::before{content:counter(s,decimal-leading-zero);position:absolute;left:0;top:-1px;
   font-weight:800;font-size:13px;color:var(--slate);background:var(--grey);
@@ -307,8 +305,9 @@
 .disclaim{font-size:12.5px;color:#c6d7de;margin-top:10px;font-weight:500}
 .est-mobile{display:none;font-size:10px;font-weight:700;letter-spacing:.3em;text-transform:uppercase;color:rgba(192,215,225,.75);margin-top:26px}
 @media(max-width:900px){.est-mobile{display:block}}
-.calc-help{margin-top:12px;font-size:13px;color:var(--muted);background:var(--paper);
-  border:1px solid #e3e6e6;border-radius:10px;padding:11px 14px;max-width:46em;font-weight:500}
+.calc-help{margin-top:16px;font-size:13px;color:#6a5a34;background:#fbf3dc;
+  border:1px solid #ecdcae;border-left:3px solid var(--bronze);border-radius:10px;
+  padding:12px 15px;max-width:46em;font-weight:500}
 
 /* diagnostic anchors */
 .d-labelblock{display:flex;flex-direction:column;gap:4px;min-width:0}
@@ -332,7 +331,7 @@
 .vid-card video{width:100%;aspect-ratio:16/9;border-radius:12px;background:#000;display:block}
 .vid-cap{font-size:13px;font-weight:600;color:#4a5a61;margin-top:8px}
 .vid-cap b{color:var(--bronze-d)}
-.pb-note{margin-top:14px;font-size:11.5px;color:var(--sage)}
+.pb-note{margin-top:14px;font-size:11.5px;color:var(--sage);text-align:center}
 
 /* ladder */
 .ladder{background:var(--paper)}
@@ -365,6 +364,11 @@ section[id]{scroll-margin-top:72px}
 .score{transition:background .13s,transform .13s,border-color .13s,box-shadow .13s}
 .score[aria-pressed="true"]{box-shadow:0 4px 14px rgba(184,128,87,.35);transform:translateY(-1px)}
 
+/* tighter line-height on multi-line headlines (feedback) */
+.intro h2,.f-title,.calc h2,.diag h2,.pb-title,.l-title,.p-q,.result .r-link{line-height:1.14}
+/* white text on bronze CTA buttons — .x61 a{color:inherit} was overriding .btn (feedback) */
+.x61 a.btn{color:#fff}
+.x61 a.btn.ghost{color:var(--slate)}
 :focus-visible{outline:2.5px solid var(--bronze);outline-offset:2px;border-radius:4px}
 @media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}
   .reveal{opacity:1;transform:none}}
@@ -382,23 +386,14 @@ section[id]{scroll-margin-top:72px}
     <div class="wrap">
     <div class="eyebrow">The focus formula for clothing brands</div>
     <h1 class="h-title">The 6x1 Method<span class="tm">&trade;</span></h1>
-    <div class="h-sub">Six Ones. One Year.</div>
-    <div class="h-rule"></div>
     <p class="h-tag">The simplified path clothing brands use to get to $100K months. Six ones: one audience, one message, one offer, one product, one traffic source, held for one year.</p>
     <div class="proof">
       <div class="big">$3K&nbsp;/&nbsp;month <em>to</em> $80K&nbsp;/&nbsp;month</div>
-      <div class="cap">Coco Pina stopped selling everything and went all in on one dress. Less than twelve months later: better margins, faster shipping, and sold out. Now pushing $100K.</div>
+      <div class="cap">CocoPina stopped selling everything and went all in on one dress. Less than twelve months later: better margins, faster shipping, and sold out. Now pushing $100K.</div>
       <div class="disclaim">Results aren&rsquo;t typical. They depend on your product, your market, and how hard you run the playbook.</div>
     <div class="est-mobile">Est. 2015 &mdash; Allen, Texas</div>
     </div>
   </div></section>
-
-  <div class="marquee" aria-hidden="true"><div class="marquee-track">
-    <span>One Audience</span><i>&bull;</i><span>One Message</span><i>&bull;</i><span>One Offer</span><i>&bull;</i><span>One Product</span><i>&bull;</i><span>One Traffic Source</span><i>&bull;</i><span>One Year</span><i>&bull;</i>
-    <span>One Audience</span><i>&bull;</i><span>One Message</span><i>&bull;</i><span>One Offer</span><i>&bull;</i><span>One Product</span><i>&bull;</i><span>One Traffic Source</span><i>&bull;</i><span>One Year</span><i>&bull;</i>
-    <span>One Audience</span><i>&bull;</i><span>One Message</span><i>&bull;</i><span>One Offer</span><i>&bull;</i><span>One Product</span><i>&bull;</i><span>One Traffic Source</span><i>&bull;</i><span>One Year</span><i>&bull;</i>
-    <span>One Audience</span><i>&bull;</i><span>One Message</span><i>&bull;</i><span>One Offer</span><i>&bull;</i><span>One Product</span><i>&bull;</i><span>One Traffic Source</span><i>&bull;</i><span>One Year</span><i>&bull;</i>
-  </div></div>
 
   <nav class="pathwrap" aria-label="The six pillars"><div class="wrap">
     <div class="path"><a class="chip" href="#p01"><span class="chip-n">01</span>One Audience</a><a class="chip" href="#p02"><span class="chip-n">02</span>One Message</a><a class="chip" href="#p03"><span class="chip-n">03</span>One Offer</a><a class="chip" href="#p04"><span class="chip-n">04</span>One Product</a><a class="chip" href="#p05"><span class="chip-n">05</span>One Traffic Source</a><a class="chip" href="#p06"><span class="chip-n">06</span>One Year</a></div>
@@ -413,7 +408,7 @@ section[id]{scroll-margin-top:72px}
   <section class="fear"><div class="wrap">
     <div class="f-eye">The fear</div>
     <h2 class="f-title">&ldquo;It seems too simple. Won&rsquo;t I leave money on the table?&rdquo;</h2>
-    <p class="f-body">This fear stops almost everyone. It took Coco Pina nearly a year to get past it. The truth: try to be everything to everyone and <b>you&rsquo;re invisible to the people who would actually love you.</b> Going specific isn&rsquo;t leaving customers behind. <b>It&rsquo;s giving your best customers a reason to choose you.</b></p>
+    <p class="f-body">This fear stops almost everyone. It took CocoPina nearly a year to get past it. The truth: try to be everything to everyone and <b>you&rsquo;re invisible to the people who would actually love you.</b> Going specific isn&rsquo;t leaving customers behind. <b>It&rsquo;s giving your best customers a reason to choose you.</b></p>
   </div></section>
 
   <main class="pillars">
@@ -503,7 +498,7 @@ section[id]{scroll-margin-top:72px}
           </div>
           <aside class="p-side">
             <div class="callout apparel"><div class="c-label">Apparel lens</div><p>Buying deep on one product (even one style in two colors) unlocks better margins, better inventory control, and faster shipping. Volume drives your cost down and simplicity speeds everything up.</p></div>
-            <div class="callout wild"><img class="c-img" src="https://cdn.shopify.com/s/files/1/0636/6101/5273/files/cocopina-DRSMA2501-aria-3x4-Bali-Blue-14.jpg?v=1778989626&width=560" alt="Coco Pina&rsquo;s hero dress" loading="lazy"><div class="c-label">In the wild</div><p>Coco Pina was one dress away the whole time. More clicks, more saves, more repeat buyers, and it was already selling out. Everything else was noise. The dress was the signal.</p></div>
+            <div class="callout wild"><img class="c-img" src="https://cdn.shopify.com/s/files/1/0636/6101/5273/files/cocopina-DRSMA2501-aria-3x4-Bali-Blue-14.jpg?v=1778989626&width=560" alt="CocoPina&rsquo;s hero dress" loading="lazy"><div class="c-label">In the wild</div><p>CocoPina was one dress away the whole time. More clicks, more saves, more repeat buyers, and it was already selling out. Everything else was noise. The dress was the signal.</p></div>
             <div class="callout signal"><div class="c-label">You&rsquo;ve got it when</div><p>You can name the one product you&rsquo;d put your full ad budget, content, and homepage behind, and your spend actually proves it.</p></div>
           </aside>
         </div>
@@ -544,7 +539,7 @@ section[id]{scroll-margin-top:72px}
             <ol class="p-how"><li>When the panic hits, don&rsquo;t ask &ldquo;is this working fast enough?&rdquo; Ask &ldquo;are we moving in the right direction?&rdquo; Those are two different questions.</li><li>Check the objective truth once a month: sales trend, cost per purchase, repeat buyers, and whether you actually ran the playbook. Feelings lie. These numbers don&rsquo;t.</li><li>Moving in the right direction? Keep going and get sharper every week. Wrong direction for 2 or 3 months straight? Now a pivot is a decision, not a panic.</li><li>Let it compound: the algorithm learns, your audience grows, your ads get cheaper as your proof builds. Quitting resets all of it to zero.</li></ol>
           </div>
           <aside class="p-side">
-            <div class="callout apparel"><div class="c-label">Apparel lens</div><p>Coco Pina almost went back to selling everything. They stayed the course, and $3,000 a month became $80,000 a month. It took a year of learning, not a year of change.</p></div>
+            <div class="callout apparel"><div class="c-label">Apparel lens</div><p>CocoPina almost went back to selling everything. They stayed the course, and $3,000 a month became $80,000 a month. It took a year of learning, not a year of change.</p></div>
             <div class="callout wild"><div class="c-label">In the wild</div><p>Most founders quit at month three or four. Right before it would&rsquo;ve worked.</p></div>
             <div class="callout signal"><div class="c-label">You&rsquo;ve got it when</div><p>A year from now you&rsquo;re running a sharper version of the same plan, not a different plan.</p></div>
           </aside>
@@ -605,15 +600,15 @@ section[id]{scroll-margin-top:72px}
     <div class="pb-grid">
       <blockquote class="pb-card">
         <p>&ldquo;We had our first 10K month last month (in fact $11.5k). Letttttttt&rsquo;sss GOOOOO.&rdquo;</p>
-        <footer><b>Elizabeth</b> &middot; Buff Bo</footer>
+        <footer><b>Elizabeth</b> &middot; OSO member</footer>
       </blockquote>
       <blockquote class="pb-card">
         <p>&ldquo;I&rsquo;ve only been here three days and I can tell you this is the best community I&rsquo;ve joined&hellip; In three days I&rsquo;ve learned more and done more to my store and ads than I learned in a year. I can see this being the best investment I&rsquo;ve ever made.&rdquo;</p>
-        <footer><b>Jacob Smith</b> &middot; Squad Six Apparel</footer>
+        <footer><b>Jacob Smith</b> &middot; OSO member</footer>
       </blockquote>
       <blockquote class="pb-card">
         <p>&ldquo;We&rsquo;re moving in the right direction&hellip; we&rsquo;ve just got to stay laser-focused.&rdquo;</p>
-        <footer><b>Anu</b> &middot; faith-based hat brand, up 40% year over year on one hero product</footer>
+        <footer><b>Anu</b> &middot; OSO member</footer>
       </blockquote>
     </div>
     
@@ -731,6 +726,13 @@ section[id]{scroll-margin-top:72px}
     <p class="l-honest">The strategy session is a real conversation with one of our consultants, not a webinar in disguise. If OSO fits, we&rsquo;ll invite you in. If it doesn&rsquo;t, we&rsquo;ll point you at the right next step and you lose nothing.</p>
     <div class="l-cta"><a class="btn" href="https://sales.bitbranding.co" target="_blank" rel="noopener">Book your free 45-minute strategy session</a></div>
   </div></section>
+
+  <div class="marquee" aria-hidden="true"><div class="marquee-track">
+    <span>One Audience</span><i>&bull;</i><span>One Message</span><i>&bull;</i><span>One Offer</span><i>&bull;</i><span>One Product</span><i>&bull;</i><span>One Traffic Source</span><i>&bull;</i><span>One Year</span><i>&bull;</i>
+    <span>One Audience</span><i>&bull;</i><span>One Message</span><i>&bull;</i><span>One Offer</span><i>&bull;</i><span>One Product</span><i>&bull;</i><span>One Traffic Source</span><i>&bull;</i><span>One Year</span><i>&bull;</i>
+    <span>One Audience</span><i>&bull;</i><span>One Message</span><i>&bull;</i><span>One Offer</span><i>&bull;</i><span>One Product</span><i>&bull;</i><span>One Traffic Source</span><i>&bull;</i><span>One Year</span><i>&bull;</i>
+    <span>One Audience</span><i>&bull;</i><span>One Message</span><i>&bull;</i><span>One Offer</span><i>&bull;</i><span>One Product</span><i>&bull;</i><span>One Traffic Source</span><i>&bull;</i><span>One Year</span><i>&bull;</i>
+  </div></div>
 
   <footer class="site-foot"><div class="wrap">
     <div>
@@ -920,7 +922,9 @@ section[id]{scroll-margin-top:72px}
 
 </body>
 </html>
-<style>.chip{color:var(--ink);padding:9px 15px;font-weight:700;background:var(--cream);border:1px solid #d3c391;border-radius:999px;box-shadow:0 1px 0 rgba(0,0,0,.25)}.chip:hover{background:#f0e5c4}.chip-n{color:var(--bronze-d)}.calc-inputs{grid-template-columns:repeat(5,1fr)}@media(max-width:860px){.calc-inputs{grid-template-columns:repeat(2,1fr)}}.field label{min-height:1.2em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}</style>
-<script>document.getElementById('captureForm').addEventListener('submit',function(){var em=document.getElementById('capEmail').value.trim();if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(em))return;var sc={},tot=0,n=0;document.querySelectorAll('.score[aria-pressed="true"]').forEach(function(b){sc[b.getAttribute('data-p')]=+b.getAttribute('data-v');tot+=+b.getAttribute('data-v');n++;});var names={'01':'One Audience','02':'One Message','03':'One Offer','04':'One Product','05':'One Traffic Source','06':'One Year'};var ks=['01','02','03','04','05','06'],min=9,wk='';for(var i=0;i<6;i++){var k=ks[i];if(sc[k]&&sc[k]<min){min=sc[k];wk=names[k];}}fetch('https://services.leadconnectorhq.com/hooks/pPJqQV3lYSUYuwoT1R7D/webhook-trigger/ad9f3620-afe6-401e-8f1c-e95d3fc98e00',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({email:em,source:'6x1-method-guide',scores:sc,total:n===6?tot:null,weakest:wk}),keepalive:true}).catch(function(){});});</script>
-<script>(function(){var p=document.querySelector('.pillar .callout.wild');if(p&&!p.querySelector('img')){var i=document.createElement('img');i.className='c-img';i.loading='lazy';i.alt='This Is My House Dress Rosalie housedress';i.src='https://cdn.shopify.com/s/files/1/0888/3136/1345/files/DSCF8887.jpg?v=1738260265&width=560';p.insertBefore(i,p.firstChild);}})();</script>
+<style>.chip{color:var(--ink);padding:9px 15px;font-weight:700;background:var(--cream);border:1px solid #d3c391;border-radius:999px;box-shadow:0 1px 0 rgba(0,0,0,.25)}.chip:hover{background:#f0e5c4}.chip-n{color:var(--bronze-d)}.calc-inputs{grid-template-columns:repeat(5,1fr)}@media(max-width:860px){.calc-inputs{grid-template-columns:repeat(2,1fr)}}.field label{min-height:1.2em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+/* In-the-wild images: smaller, text beside (Christian feedback) */
+.callout.wild{overflow:hidden}
+.callout.wild .c-img{float:left;width:132px;margin:3px 14px 6px 0}
+@media(max-width:400px){.callout.wild .c-img{float:none;width:100%;margin:0 0 12px}}</style><script>(function(){var p=document.querySelector('.pillar .callout.wild');if(p&&!p.querySelector('img')){var i=document.createElement('img');i.className='c-img';i.loading='lazy';i.alt='This Is My House Dress Rosalie housedress';i.src='https://cdn.shopify.com/s/files/1/0888/3136/1345/files/DSCF8887.jpg?v=1738260265&width=560';p.insertBefore(i,p.firstChild);}})();</script>
 <script>document.getElementById('captureForm').addEventListener('submit',function(){var em=document.getElementById('capEmail').value.trim();if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(em))return;var flat={'01':'score_audience','02':'score_message','03':'score_offer','04':'score_product','05':'score_traffic','06':'score_year'};var names={'01':'One Audience','02':'One Message','03':'One Offer','04':'One Product','05':'One Traffic Source','06':'One Year'};var sc={},tot=0,n=0;document.querySelectorAll('.score[aria-pressed="true"]').forEach(function(b){var p=b.getAttribute('data-p'),v=+b.getAttribute('data-v');sc[p]=v;tot+=v;n++;});var pl={email:em,source:'6x1-method-guide',total:null,weakest_link:''};var ks=['01','02','03','04','05','06'],min=9;for(var i=0;i<6;i++){var k=ks[i];if(sc[k]!=null){pl[flat[k]]=sc[k];if(sc[k]<min){min=sc[k];pl.weakest_link=names[k];}}}if(n===6){pl.total=tot;}fetch('https://services.leadconnectorhq.com/hooks/pPJqQV3lYSUYuwoT1R7D/webhook-trigger/IRPezwXhLeIKpWsfnfZZ',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(pl),keepalive:true}).catch(function(){});});</script>
